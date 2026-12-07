@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-02T07:05:00-05:00",
+  "generated_at": "2026-12-07T08:45:00-05:00",
   "vendors": [
     {
       "vendor_name": "NetSuite (Oracle)",
@@ -105,7 +105,7 @@
       },
       "mdf_available": {
         "offered": true,
-        "notes": "SAP PartnerEdge Sell partners may earn MDF and business-development funds. CRN's 2026 Partner Program Guide reports that SAP consolidated MDF and BDF into a single proposal-driven development fund; it does not state amounts or eligibility. SAP's current Sell page says MDF validity is up to 21 months."
+        "notes": "SAP PartnerEdge Sell partners may earn MDF and business-development funds. CRN's 2026 Partner Program Guide reports that SAP consolidated MDF and BDF into a single proposal-driven development fund; it does not state amounts or eligibility. SAP's current Sell page says MDF validity is up to 21 months. For 2027, SAP adds pre-allocated Development Fund budgets for partners with €1M+ Corporate ACV over the prior four rolling quarters (sized by revenue plus Public Cloud, Corporate, AI, and net-new multipliers), while other partners keep proposal-based access; approved claims move to automated payment from the end of Q1 2027."
       },
       "certification_cost": "Not separately priced; SAP Learning Hub partner edition includes 4 exam attempts/year",
       "annual_partner_fee": "Sell/Service track: €3,700/year; Build track only: €2,000/year (+€1,700 to add another track); Partner Grouping Agreement fees scale €4,200–€39,000 by entity count",
@@ -136,6 +136,11 @@
           "date": "2026-01-19",
           "change": "Updates to SAP's Integration Certification Program for Partner-Built Solutions",
           "source_url": "https://news.sap.com/2026/01/updates-sap-integration-certification-program-partner-built-solutions/"
+        },
+        {
+          "date": "2026-11-17",
+          "change": "SAP announced 2027 Development Fund enhancements: partners with €1M+ Corporate ACV over the previous four rolling quarters (Q4 2025–Q3 2026 at launch) who meet entry, compliance, and eligibility criteria receive a pre-allocated budget visible for at least H1 2027, sized by revenue above the threshold plus multipliers for Public Cloud share, Corporate focus, AI alignment, and net-new names. Other partners keep proposal-based access; forms are shortened and approved claims flow to automated payment starting with claims at the end of Q1 2027. Amounts are not published.",
+          "source_url": "https://community.sap.com/t5/technology-blog-posts-by-sap/plan-ahead-win-together-development-fund-enhancements-for-2027/ba-p/14524212"
         }
       ],
       "best_fit_icp": "Enterprise (S/4HANA) and SMB (Business One) — dual segment",
@@ -176,6 +181,10 @@
         {
           "label": "CRN: 2026 Partner Program Guide — 5-Star Software Vendor Programs",
           "url": "https://www.crn.com/news/channel-news/2026/5-star-software-vendor-programs"
+        },
+        {
+          "label": "SAP Community: Plan Ahead, Win Together — Development Fund Enhancements for 2027 (Nov 2026)",
+          "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/plan-ahead-win-together-development-fund-enhancements-for-2027/ba-p/14524212"
         }
       ]
     },
@@ -364,14 +373,14 @@
       "revenue_share_range": "FY27 (Jul 1, 2026–Jun 30, 2027): Dynamics 365 incentives shift from flat run-rate rebates to premium-SKU Strategic Product Accelerators plus a year-on-year Growth Accelerator; Sherweb analysis states up to 19.5% earning opportunity, while Microsoft does not publish a Dynamics-specific rate table. New FY27 Frontier Accelerate incentives cover Copilot, Business Processes, and AI-Ready Productivity portfolios and require a 33% portfolio performance rate, measured at quarterly milestones over the 12 months after each engagement. MSPs can earn 15% Partner Earned Credit on managed Azure consumption. On October 1, Microsoft retargeted FY27 partner investments without increasing the total commitment: the refreshed Business Applications Pre-Sales Advisor incentive now also covers CSP customers, uses adjusted rate cards, and requires the Business Applications specialization; payout rates are not disclosed. Microsoft also announced a CSP Copilot Cowork activation incentive in September and CSP license-based growth margins went live October 1, 2026; Microsoft announcement pages do not state their payout rates or full eligibility terms. An October 29 announcement also lists 7.5% promotional pricing for eligible CSP direct-bill partners and distributors on Microsoft Defender Suite for Business Premium and Microsoft Purview Suite for Business Premium for eligible customers with fewer than 300 seats; this is customer-facing promotional pricing, not a published partner commission.",
       "deal_registration": {
         "offered": true,
-        "protection_period": "Managed via Microsoft co-sell and referral programs; in FY27 Azure IP co-sell is Marketplace-first and PRACR is no longer the broad co-sell mechanism. Starting November 2, 2026, Microsoft-sourced SMB referrals must be accepted or rejected within five calendar days or expire and may be rerouted; Corporate and Enterprise referrals retain 14 days. A separate deal-protection period is not publicly disclosed."
+        "protection_period": "Managed via Microsoft co-sell and referral programs; in FY27 Azure IP co-sell is Marketplace-first and PRACR is no longer the broad co-sell mechanism. Starting November 2, 2026, Microsoft-sourced SMB referrals must be accepted or rejected within five calendar days or expire and may be rerouted; Corporate and Enterprise referrals retain 14 days. A separate deal-protection period is not publicly disclosed. From January 2027, co-sell leads and opportunities move into Partner Center for Sales in Microsoft Teams (phased rollout), which requires Partner Seller Directory setup."
       },
       "mdf_available": {
         "offered": true,
         "notes": "MDF available through the Partner Incentives program, tied to designation level and co-sell performance; separately, eligible partners can receive up to $30,000 in Azure sponsorships through Frontier Accelerate for Marketplace Premium (not described as MDF)"
       },
       "certification_cost": "Individual Microsoft Certified: Dynamics 365 exams typically ~$165 USD each; FY27 Business Applications skilling updates replace MB-280 with AB-210, Dynamics 365 Finance & Operations/Supply Chain solution-architect skilling with AB-100, PL-200 with AB-410, and MB-240 with AB-250 for affected designations/specializations. On August 31, AZ-500 retired for SC-500 and PL-200 retired for AB-410; completed retiring certifications remain valid for one year.",
-      "annual_partner_fee": "Not a flat fee — gated by revenue thresholds; Direct Bill CSP requires $1M+ trailing-12-month cloud revenue in FY26 (raised from a prior ~$300K/year bar), per Novistra Capital ecosystem report",
+      "annual_partner_fee": "Not a flat fee — gated by revenue thresholds; Direct Bill CSP requires $1M+ trailing-12-month cloud revenue in FY26 (raised from a prior ~$300K/year bar), per Novistra Capital ecosystem report. Partner benefits packages are a separate optional annual cost: Partner Launch USD 350, Partner Success Core USD 925, and the new Partner Success Advanced USD 3,000/year (announced November 2026); Partner Success Expanded pricing is shown in Partner Center.",
       "ecosystem_size": "500,000+ partners across the overall Microsoft Cloud Partner Program ecosystem (not Dynamics-specific); more than 1,500 partner businesses hold Microsoft's diverse/minority-owned certification (per CRN)",
       "geographic_reach": "Global",
       "recent_program_changes": [
@@ -459,6 +468,21 @@
           "date": "2026-04-08",
           "change": "Microsoft Tech Community post on the growth engine for partners: Business Central, AI, and partner-to-partner (P2P) motions as a new focus area for MSPs and Business Applications partners",
           "source_url": "https://techcommunity.microsoft.com/blog/partnernews/ep-38--the-new-growth-engine-for-microsoft-partners-business-central-ai-and-p2p-/4504512"
+        },
+        {
+          "date": "2026-11-05",
+          "change": "Microsoft announced two permanent CSP bundles pairing Dynamics 365 Business Central Essentials or Premium with Microsoft 365 Copilot Business for customers up to 300 seats: USD 95 and USD 125 per user/month (USD 6 below buying separately). They appear in the December 1 price-list preview and become available January 1, 2027.",
+          "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november"
+        },
+        {
+          "date": "2026-11-20",
+          "change": "At Ignite, Microsoft refreshed AI Cloud Partner Program benefits packages: new Partner Success Advanced Benefits package at USD 3,000/year sits between Core and Expanded; Partner Launch and Partner Success Core now include Microsoft 365 Copilot Business at no extra cost; packages start at USD 350/year (Partner Center lists Launch at USD 350 and Core at USD 925).",
+          "source_url": "https://techcommunity.microsoft.com/blog/partnernews/partner-blog--turn-microsoft-ignite-announcements-into-your-next-growth-opportun/4574978"
+        },
+        {
+          "date": "2026-12-01",
+          "change": "Microsoft said Partner Center for Sales, a Teams-native co-sell experience for joint leads and co-sell opportunities, launches broadly in January with phased access; partners must first set up Partner Seller Directory routing rules and seller mapping. An updated Microsoft Partner Agreement and CSP Program Guide also took effect December 1, 2026 (France direct-bill/distributor partners must accept by February 28, 2027).",
+          "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
         }
       ],
       "best_fit_icp": "SMB (Business Central) to Enterprise (Finance & Operations)",
@@ -523,6 +547,22 @@
         {
           "label": "Microsoft Partner Center October 2026 announcements",
           "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october"
+        },
+        {
+          "label": "Microsoft Partner Center: November 2026 announcements",
+          "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november"
+        },
+        {
+          "label": "Microsoft Partner Blog: Turn Microsoft Ignite announcements into your next growth opportunity (Nov 2026)",
+          "url": "https://techcommunity.microsoft.com/blog/partnernews/partner-blog--turn-microsoft-ignite-announcements-into-your-next-growth-opportun/4574978"
+        },
+        {
+          "label": "Microsoft Learn: Manage membership — partner benefits package costs",
+          "url": "https://learn.microsoft.com/en-us/partner-center/membership/mpn-overview"
+        },
+        {
+          "label": "Microsoft Partner Center: December 2026 announcements",
+          "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
         }
       ]
     },
@@ -550,7 +590,7 @@
       },
       "certification_cost": "Included in Learning ($990/year) or Official ($3,950/year) partnership fee",
       "annual_partner_fee": "Learning tier: $990/year; Official tier: $3,950/year",
-      "ecosystem_size": "Reported figures vary significantly by source and date: ~9,500 partners (Apr 2025, Odoo Partnerships & Alliances via LinkedIn); 11,291 partners (Sep 2025, Odoo Unlocked #012); 10,000+ partners cited at OXP 2025 event; 3,980 publicly listed/certified partners across 226 countries as of Mar 2026 (JustDoers directory), which is described as roughly one-third of the full network since thousands remain in the unlisted 'Learning' tier.",
+      "ecosystem_size": "Reported figures vary significantly by source and date: ~9,500 partners (Apr 2025, Odoo Partnerships & Alliances via LinkedIn); 11,291 partners (Sep 2025, Odoo Unlocked #012); 10,000+ partners cited at OXP 2025 event; 3,980 publicly listed/certified partners across 226 countries as of Mar 2026 (JustDoers directory), which is described as roughly one-third of the full network since thousands remain in the unlisted 'Learning' tier. Mediod Consulting counted 4,504 public directory listings across 171 countries (3,249 Ready / 907 Silver / 348 Gold) as of October 23–24, 2026, published November 4, 2026.",
       "geographic_reach": "Global — strong presence in Europe (Belgium HQ), growing in North America and Asia",
       "recent_program_changes": [
         {
@@ -567,6 +607,11 @@
           "date": "2026-03-22",
           "change": "Public partner directory reached 3,980 listed partners with 71,408 total client references and 1,157,204 total seats, per JustDoers Odoo Partners Directory",
           "source_url": "https://www.justdoers.com/odoo-partners-directory"
+        },
+        {
+          "date": "2026-11-04",
+          "change": "Mediod Consulting's analysis of Odoo's public partner directory (collected October 23–24, 2026) counted 4,504 listings across 171 countries: 3,249 Ready, 907 Silver, and 348 Gold (7.7% Gold). It notes Odoo showed roughly 4,465 partners in a separate check that month; listings are not unique companies.",
+          "source_url": "https://mediodconsulting.com/odoo-partners-by-country-2026/"
         }
       ],
       "best_fit_icp": "SMB to Mid-market",
@@ -603,6 +648,10 @@
         {
           "label": "Odoo Partnership Program: Where to Start (YouTube, commission structure detail)",
           "url": "https://www.youtube.com/watch?v=LYsD1EaE1pA"
+        },
+        {
+          "label": "Mediod Consulting: Odoo Partners by Country (2026)",
+          "url": "https://mediodconsulting.com/odoo-partners-by-country-2026/"
         }
       ]
     },
@@ -699,7 +748,7 @@
       },
       "certification_cost": "Not publicly disclosed; Epicor Certified Partner status requires completing and maintaining a required number of Epicor product certifications, renewed annually",
       "annual_partner_fee": "Not publicly disclosed",
-      "ecosystem_size": "400+ partners (per research summary)",
+      "ecosystem_size": "Approximately 1,800 partners (Epicor press release, Nov 5, 2026); earlier research summary cited 400+",
       "geographic_reach": "Global, with strength in manufacturing and distribution (Kinetic) and wholesale distribution (Prophet 21)",
       "recent_program_changes": [
         {
@@ -711,6 +760,11 @@
           "date": "2026-03-25",
           "change": "Epicor promoted its Channel Partner Community recruitment on LinkedIn, indicating active partner recruitment push",
           "source_url": "https://www.linkedin.com/posts/epicor_join-our-channel-partner-community-activity-7442646049783029760-ddts"
+        },
+        {
+          "date": "2026-11-05",
+          "change": "Epicor's IDC MarketScape press release states Epicor has approximately 1,800 partners extending implementation capacity, local expertise, and industry-specific innovation — far above the 400+ figure previously tracked here.",
+          "source_url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-named-leader-2026-idc-marketscape-worldwide-ai-enabled-manufacturing-erp/"
         }
       ],
       "best_fit_icp": "Vertical-specific — manufacturing (Kinetic) and wholesale distribution (Prophet 21), SMB to Mid-market",
@@ -747,6 +801,10 @@
         {
           "label": "LinkedIn: Epicor — Join Our Channel Partner Community",
           "url": "https://www.linkedin.com/posts/epicor_join-our-channel-partner-community-activity-7442646049783029760-ddts"
+        },
+        {
+          "label": "Epicor: Named a Leader in 2026 IDC MarketScape for AI-Enabled Manufacturing ERP (Nov 2026)",
+          "url": "https://www.epicor.com/en-us/newsroom/news-releases/epicor-named-leader-2026-idc-marketscape-worldwide-ai-enabled-manufacturing-erp/"
         }
       ]
     },
