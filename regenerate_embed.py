@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
-"""Regenerate embed.html + embed.js from index.html. Called by the daily cron."""
+"""Regenerate embed.html from index.html (embed.js is a static loader). Called by the daily cron.
+
+Self-contained: imports _gen_embeds.py from this script's own directory, so it works from any
+checkout location (the old /home/user/workspace/dashboards-2026-07 helper path no longer exists).
+"""
 import sys
-sys.path.insert(0, '/home/user/workspace/dashboards-2026-07')
-from _gen_embeds import generate_embed
 from pathlib import Path
-generate_embed(Path('/home/user/workspace/erp-partner-scorecard'), 'pa-erp-scorecard', 'https://partnerawesome-llc.github.io/erp-partner-scorecard/')
-print('Regenerated embed.html + embed.js for pa-erp-scorecard')
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from _gen_embeds import generate_embed  # noqa: E402
+
+generate_embed(HERE, 'pa-erp-scorecard', 'https://partnerawesome-llc.github.io/erp-partner-scorecard/')
+print('Regenerated embed.html for pa-erp-scorecard (embed.js unchanged)')
